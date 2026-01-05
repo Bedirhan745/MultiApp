@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Odev3.Pages.GorevDetayPage"
+             Title="Görev Detayı"
+             BackgroundColor="{AppThemeBinding Light={StaticResource BackgroundLight}, Dark={StaticResource BackgroundDark}}">
+
+    <ScrollView>
+        <StackLayout Padding="20" Spacing="20">
+
+            <!-- Başlık -->
+            <Label Text="Başlık"
+                   FontSize="16"
+                   FontAttributes="Bold"
+                   TextColor="{AppThemeBinding Light={StaticResource TextLight}, Dark={StaticResource TextDark}}"/>
+
+            <Entry x:Name="txtBaslik"
+                   Placeholder="Görev başlığı"
+                   TextColor="{AppThemeBinding Light={StaticResource TextLight}, Dark={StaticResource TextDark}}"/>
+
+            <!-- Detay -->
+            <Label Text="Detay"
+                   FontSize="16"
+                   FontAttributes="Bold"
+                   TextColor="{AppThemeBinding Light={StaticResource TextLight}, Dark={StaticResource TextDark}}"/>
+
+            <Editor x:Name="txtDetay"
+                    HeightRequest="150"
+                    Placeholder="Görev detayı"
+                    TextColor="{AppThemeBinding Light={StaticResource TextLight}, Dark={StaticResource TextDark}}"/>
+
+            <!-- Tarih -->
+            <Label Text="Tarih"
+                   FontSize="16"
+                   FontAttributes="Bold"
+                   TextColor="{AppThemeBinding Light={StaticResource TextLight}, Dark={StaticResource TextDark}}"/>
+
+            <DatePicker x:Name="dpTarih"
+                        TextColor="{AppThemeBinding Light={StaticResource TextLight}, Dark={StaticResource TextDark}}"/>
+
+            <!-- Saat -->
+            <Label Text="Saat"
+                   FontSize="16"
+                   FontAttributes="Bold"
+                   TextColor="{AppThemeBinding Light={StaticResource TextLight}, Dark={StaticResource TextDark}}"/>
+
+            <TimePicker x:Name="tpSaat"
+                        TextColor="{AppThemeBinding Light={StaticResource TextLight}, Dark={StaticResource TextDark}}"/>
+
+            <!-- Tamamlandı -->
+            <HorizontalStackLayout Spacing="10">
+                <CheckBox x:Name="chkTamamlandi"/>
+                <Label Text="Tamamlandı"
+                       FontSize="16"
+                       TextColor="{AppThemeBinding Light={StaticResource TextLight}, Dark={StaticResource TextDark}}"/>
+            </HorizontalStackLayout>
+
+            <!-- Butonlar -->
+            <Grid ColumnDefinitions="*,*" ColumnSpacing="10" Margin="0,20,0,0">
+                <Button Text="Tamam"
+                        Clicked="OnTamamClicked"
+                        BackgroundColor="{StaticResource Primary}"
+                        TextColor="White"/>
+
+                <Button Text="İptal"
+                        Grid.Column="1"
+                        Clicked="OnIptalClicked"
+                        BackgroundColor="{StaticResource Gray500}"
+                        TextColor="White"/>
+            </Grid>
+
+        </StackLayout>
+    </ScrollView>
+
+</ContentPage>

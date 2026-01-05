@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Odev3.Pages.AyarlarPage"
+             Title="Ayarlar"
+             BackgroundColor="{AppThemeBinding Light={StaticResource BackgroundLight}, Dark={StaticResource BackgroundDark}}">
+
+    <ScrollView>
+        <StackLayout Padding="20" Spacing="30">
+
+            <Label Text="Tema Ayarları"
+                   FontSize="24"
+                   FontAttributes="Bold"
+                   TextColor="{AppThemeBinding Light={StaticResource TextLight}, Dark={StaticResource TextDark}}"/>
+
+            <Border StrokeThickness="1"
+                    Stroke="{StaticResource Gray400}"
+                    Padding="20">
+
+                <StackLayout Spacing="15">
+
+                    <Label Text="Uygulama Teması"
+                           FontSize="18"
+                           FontAttributes="Bold"
+                           TextColor="{AppThemeBinding Light={StaticResource TextLight}, Dark={StaticResource TextDark}}"/>
+
+                    <Grid ColumnDefinitions="Auto,*,Auto">
+
+                        <Label Text="Açık"
+                               TextColor="{AppThemeBinding Light={StaticResource TextLight}, Dark={StaticResource TextDark}}"/>
+
+                        <Switch x:Name="switchTema"
+                                Grid.Column="1"
+                                HorizontalOptions="Center"
+                                Toggled="OnTemaSwitchToggled"/>
+
+                        <Label Text="Koyu"
+                               Grid.Column="2"
+                               TextColor="{AppThemeBinding Light={StaticResource TextLight}, Dark={StaticResource TextDark}}"/>
+                    </Grid>
+
+                    <Label x:Name="lblTemaDurumu"
+                           FontSize="14"
+                           TextColor="{StaticResource Gray500}"
+                           HorizontalOptions="Center"/>
+                </StackLayout>
+
+            </Border>
+
+        </StackLayout>
+    </ScrollView>
+
+</ContentPage>

@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Odev3</name>
+    </assembly>
+    <members>
+        <member name="M:Odev3.Helpers.StringHelper.ConvertTurkishChars(System.String)">
+            <summary>
+            Türkçe karakterleri İngilizce karşılıklarıyla değiştirir
+            ç->c, Ç->C, ö->o, Ö->O, ş->s, Ş->S, ı->i, İ->I, ü->u, Ü->U, ğ->g, Ğ->G
+            </summary>
+        </member>
+        <member name="T:Odev3.Resource">
+            <summary>
+            Android Resource Designer class.
+            Exposes the Android Resource designer assembly into the project Namespace.
+            </summary>
+        </member>
+    </members>
+</doc>

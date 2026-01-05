@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Odev3.Pages.HomePage"
+             BackgroundColor="{AppThemeBinding Light={StaticResource BackgroundLight}, Dark={StaticResource BackgroundDark}}">
+
+    <ScrollView>
+        <StackLayout Padding="30" Spacing="20" HorizontalOptions="Center">
+
+            <Image Source="bedirhan.png"
+                   WidthRequest="180"
+                   HeightRequest="180"/>
+
+            <Label Text="Bedirhan Mazlum"
+                   FontSize="22"
+                   FontAttributes="Bold"
+                   TextColor="{AppThemeBinding Light={StaticResource TextLight}, Dark={StaticResource TextDark}}"
+                   HorizontalOptions="Center"/>
+
+            <Label Text="22010310055"
+                   TextColor="{StaticResource Gray500}"
+                   HorizontalOptions="Center"/>
+
+        </StackLayout>
+    </ScrollView>
+
+</ContentPage>

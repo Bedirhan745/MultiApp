@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell
+    x:Class="Odev3.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:local="clr-namespace:Odev3"
+    xmlns:pages="clr-namespace:Odev3.Pages;assembly=Odev3"
+    Title="Odev3"
+    FlyoutBackgroundColor="White">
+
+    
+
+        <ShellContent
+            Title="Home"
+            ContentTemplate="{DataTemplate pages:HomePage}" />
+
+        <ShellContent
+            Title="Kurlar"
+            ContentTemplate="{DataTemplate pages:KurlarPage}" />
+
+        <ShellContent
+            Title="Haberler"
+            ContentTemplate="{DataTemplate pages:HaberlerPage}"/>
+
+        <ShellContent
+            Title="Hava Durumu"
+            ContentTemplate="{DataTemplate pages:HavaDurumuPage}" />
+
+        <ShellContent
+            Title="Yapılacaklar"
+            ContentTemplate="{DataTemplate pages:YapilacaklarPage}"/>
+
+        <ShellContent
+            Title="Ayarlar"
+            ContentTemplate="{DataTemplate pages:AyarlarPage}" />
+
+    
+
+</Shell>

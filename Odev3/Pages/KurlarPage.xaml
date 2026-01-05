@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="Odev3.Pages.KurlarPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    Title="Güncel Kurlar"
+    BackgroundColor="{AppThemeBinding Light={StaticResource BackgroundLight}, Dark={StaticResource BackgroundDark}}">
+
+    <VerticalStackLayout>
+
+        <ActivityIndicator
+            x:Name="Loader"
+            IsVisible="False"
+            IsRunning="False"
+            HorizontalOptions="Center"
+            Margin="10" />
+
+        <CollectionView x:Name="CurrencyList">
+
+            <CollectionView.Header>
+                <Grid Padding="10" ColumnDefinitions="2*,*,*,*">
+                    <Label Text="Tür" FontAttributes="Bold"/>
+                    <Label Text="Alış" Grid.Column="1" FontAttributes="Bold"/>
+                    <Label Text="Satış" Grid.Column="2" FontAttributes="Bold"/>
+                    <Label Text="Değişim" Grid.Column="3" FontAttributes="Bold"/>
+                </Grid>
+            </CollectionView.Header>
+
+            <CollectionView.ItemTemplate>
+                <DataTemplate>
+                    <Grid Padding="10" ColumnDefinitions="2*,*,*,*">
+                        <Label Text="{Binding Kod}"/>
+                        <Label Text="{Binding Alis}" Grid.Column="1"/>
+                        <Label Text="{Binding Satis}" Grid.Column="2"/>
+                        <Label Text="{Binding Degisim}" Grid.Column="3"/>
+                    </Grid>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+
+        </CollectionView>
+
+    </VerticalStackLayout>
+</ContentPage>

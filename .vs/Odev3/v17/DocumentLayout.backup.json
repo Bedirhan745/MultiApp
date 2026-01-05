@@ -1,0 +1,228 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Bedirhan\\Desktop\\gorselProgramlama\\odevler\\odev3\\Odev3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{40EFE7DD-2309-495A-90F1-BF0306A2B514}|Odev3\\Odev3.csproj|c:\\users\\bedirhan\\desktop\\gorselprogramlama\\odevler\\odev3\\odev3\\odev3\\pages\\yapilacaklarpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{40EFE7DD-2309-495A-90F1-BF0306A2B514}|Odev3\\Odev3.csproj|solutionrelative:odev3\\pages\\yapilacaklarpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40EFE7DD-2309-495A-90F1-BF0306A2B514}|Odev3\\Odev3.csproj|c:\\users\\bedirhan\\desktop\\gorselprogramlama\\odevler\\odev3\\odev3\\odev3\\pages\\kurlarpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{40EFE7DD-2309-495A-90F1-BF0306A2B514}|Odev3\\Odev3.csproj|solutionrelative:odev3\\pages\\kurlarpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40EFE7DD-2309-495A-90F1-BF0306A2B514}|Odev3\\Odev3.csproj|c:\\users\\bedirhan\\desktop\\gorselprogramlama\\odevler\\odev3\\odev3\\odev3\\pages\\homepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{40EFE7DD-2309-495A-90F1-BF0306A2B514}|Odev3\\Odev3.csproj|solutionrelative:odev3\\pages\\homepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40EFE7DD-2309-495A-90F1-BF0306A2B514}|Odev3\\Odev3.csproj|c:\\users\\bedirhan\\desktop\\gorselprogramlama\\odevler\\odev3\\odev3\\odev3\\pages\\havadurumupage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{40EFE7DD-2309-495A-90F1-BF0306A2B514}|Odev3\\Odev3.csproj|solutionrelative:odev3\\pages\\havadurumupage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40EFE7DD-2309-495A-90F1-BF0306A2B514}|Odev3\\Odev3.csproj|c:\\users\\bedirhan\\desktop\\gorselprogramlama\\odevler\\odev3\\odev3\\odev3\\pages\\haberlerpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{40EFE7DD-2309-495A-90F1-BF0306A2B514}|Odev3\\Odev3.csproj|solutionrelative:odev3\\pages\\haberlerpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40EFE7DD-2309-495A-90F1-BF0306A2B514}|Odev3\\Odev3.csproj|c:\\users\\bedirhan\\desktop\\gorselprogramlama\\odevler\\odev3\\odev3\\odev3\\pages\\gorevdetaypage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{40EFE7DD-2309-495A-90F1-BF0306A2B514}|Odev3\\Odev3.csproj|solutionrelative:odev3\\pages\\gorevdetaypage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40EFE7DD-2309-495A-90F1-BF0306A2B514}|Odev3\\Odev3.csproj|c:\\users\\bedirhan\\desktop\\gorselprogramlama\\odevler\\odev3\\odev3\\odev3\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40EFE7DD-2309-495A-90F1-BF0306A2B514}|Odev3\\Odev3.csproj|solutionrelative:odev3\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40EFE7DD-2309-495A-90F1-BF0306A2B514}|Odev3\\Odev3.csproj|c:\\users\\bedirhan\\desktop\\gorselprogramlama\\odevler\\odev3\\odev3\\odev3\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{40EFE7DD-2309-495A-90F1-BF0306A2B514}|Odev3\\Odev3.csproj|solutionrelative:odev3\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40EFE7DD-2309-495A-90F1-BF0306A2B514}|Odev3\\Odev3.csproj|c:\\users\\bedirhan\\desktop\\gorselprogramlama\\odevler\\odev3\\odev3\\odev3\\pages\\gorevdetaypage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40EFE7DD-2309-495A-90F1-BF0306A2B514}|Odev3\\Odev3.csproj|solutionrelative:odev3\\pages\\gorevdetaypage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40EFE7DD-2309-495A-90F1-BF0306A2B514}|Odev3\\Odev3.csproj|c:\\users\\bedirhan\\desktop\\gorselprogramlama\\odevler\\odev3\\odev3\\odev3\\pages\\ayarlarpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{40EFE7DD-2309-495A-90F1-BF0306A2B514}|Odev3\\Odev3.csproj|solutionrelative:odev3\\pages\\ayarlarpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40EFE7DD-2309-495A-90F1-BF0306A2B514}|Odev3\\Odev3.csproj|c:\\users\\bedirhan\\desktop\\gorselprogramlama\\odevler\\odev3\\odev3\\odev3\\resources\\styles\\colors.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{40EFE7DD-2309-495A-90F1-BF0306A2B514}|Odev3\\Odev3.csproj|solutionrelative:odev3\\resources\\styles\\colors.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40EFE7DD-2309-495A-90F1-BF0306A2B514}|Odev3\\Odev3.csproj|c:\\users\\bedirhan\\desktop\\gorselprogramlama\\odevler\\odev3\\odev3\\odev3\\pages\\ayarlarpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40EFE7DD-2309-495A-90F1-BF0306A2B514}|Odev3\\Odev3.csproj|solutionrelative:odev3\\pages\\ayarlarpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "YapilacaklarPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Bedirhan\\Desktop\\gorselProgramlama\\odevler\\odev3\\Odev3\\Odev3\\Pages\\YapilacaklarPage.xaml",
+              "RelativeDocumentMoniker": "Odev3\\Pages\\YapilacaklarPage.xaml",
+              "ToolTip": "C:\\Users\\Bedirhan\\Desktop\\gorselProgramlama\\odevler\\odev3\\Odev3\\Odev3\\Pages\\YapilacaklarPage.xaml*",
+              "RelativeToolTip": "Odev3\\Pages\\YapilacaklarPage.xaml*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAB+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-05T05:31:37.659Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "GorevDetayPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Bedirhan\\Desktop\\gorselProgramlama\\odevler\\odev3\\Odev3\\Odev3\\Pages\\GorevDetayPage.xaml.cs",
+              "RelativeDocumentMoniker": "Odev3\\Pages\\GorevDetayPage.xaml.cs",
+              "ToolTip": "C:\\Users\\Bedirhan\\Desktop\\gorselProgramlama\\odevler\\odev3\\Odev3\\Odev3\\Pages\\GorevDetayPage.xaml.cs",
+              "RelativeToolTip": "Odev3\\Pages\\GorevDetayPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T05:22:48.971Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "KurlarPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Bedirhan\\Desktop\\gorselProgramlama\\odevler\\odev3\\Odev3\\Odev3\\Pages\\KurlarPage.xaml",
+              "RelativeDocumentMoniker": "Odev3\\Pages\\KurlarPage.xaml",
+              "ToolTip": "C:\\Users\\Bedirhan\\Desktop\\gorselProgramlama\\odevler\\odev3\\Odev3\\Odev3\\Pages\\KurlarPage.xaml",
+              "RelativeToolTip": "Odev3\\Pages\\KurlarPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAB0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-05T05:20:19.794Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HomePage.xaml",
+              "DocumentMoniker": "C:\\Users\\Bedirhan\\Desktop\\gorselProgramlama\\odevler\\odev3\\Odev3\\Odev3\\Pages\\HomePage.xaml",
+              "RelativeDocumentMoniker": "Odev3\\Pages\\HomePage.xaml",
+              "ToolTip": "C:\\Users\\Bedirhan\\Desktop\\gorselProgramlama\\odevler\\odev3\\Odev3\\Odev3\\Pages\\HomePage.xaml",
+              "RelativeToolTip": "Odev3\\Pages\\HomePage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAB8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-05T05:20:08.832Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "HavaDurumuPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Bedirhan\\Desktop\\gorselProgramlama\\odevler\\odev3\\Odev3\\Odev3\\Pages\\HavaDurumuPage.xaml",
+              "RelativeDocumentMoniker": "Odev3\\Pages\\HavaDurumuPage.xaml",
+              "ToolTip": "C:\\Users\\Bedirhan\\Desktop\\gorselProgramlama\\odevler\\odev3\\Odev3\\Odev3\\Pages\\HavaDurumuPage.xaml",
+              "RelativeToolTip": "Odev3\\Pages\\HavaDurumuPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAB+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-05T05:19:57.194Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "HaberlerPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Bedirhan\\Desktop\\gorselProgramlama\\odevler\\odev3\\Odev3\\Odev3\\Pages\\HaberlerPage.xaml",
+              "RelativeDocumentMoniker": "Odev3\\Pages\\HaberlerPage.xaml",
+              "ToolTip": "C:\\Users\\Bedirhan\\Desktop\\gorselProgramlama\\odevler\\odev3\\Odev3\\Odev3\\Pages\\HaberlerPage.xaml",
+              "RelativeToolTip": "Odev3\\Pages\\HaberlerPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAB+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-05T05:19:46.767Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "GorevDetayPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Bedirhan\\Desktop\\gorselProgramlama\\odevler\\odev3\\Odev3\\Odev3\\Pages\\GorevDetayPage.xaml",
+              "RelativeDocumentMoniker": "Odev3\\Pages\\GorevDetayPage.xaml",
+              "ToolTip": "C:\\Users\\Bedirhan\\Desktop\\gorselProgramlama\\odevler\\odev3\\Odev3\\Odev3\\Pages\\GorevDetayPage.xaml",
+              "RelativeToolTip": "Odev3\\Pages\\GorevDetayPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-05T05:19:32.623Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Colors.xaml",
+              "DocumentMoniker": "C:\\Users\\Bedirhan\\Desktop\\gorselProgramlama\\odevler\\odev3\\Odev3\\Odev3\\Resources\\Styles\\Colors.xaml",
+              "RelativeDocumentMoniker": "Odev3\\Resources\\Styles\\Colors.xaml",
+              "ToolTip": "C:\\Users\\Bedirhan\\Desktop\\gorselProgramlama\\odevler\\odev3\\Odev3\\Odev3\\Resources\\Styles\\Colors.xaml",
+              "RelativeToolTip": "Odev3\\Resources\\Styles\\Colors.xaml",
+              "ViewState": "AgIAABQAAAAAAAAAAAAgwDYAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-05T05:18:13.321Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\Bedirhan\\Desktop\\gorselProgramlama\\odevler\\odev3\\Odev3\\Odev3\\App.xaml",
+              "RelativeDocumentMoniker": "Odev3\\App.xaml",
+              "ToolTip": "C:\\Users\\Bedirhan\\Desktop\\gorselProgramlama\\odevler\\odev3\\Odev3\\Odev3\\App.xaml",
+              "RelativeToolTip": "Odev3\\App.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-05T05:15:18.257Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Bedirhan\\Desktop\\gorselProgramlama\\odevler\\odev3\\Odev3\\Odev3\\App.xaml.cs",
+              "RelativeDocumentMoniker": "Odev3\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\Bedirhan\\Desktop\\gorselProgramlama\\odevler\\odev3\\Odev3\\Odev3\\App.xaml.cs",
+              "RelativeToolTip": "Odev3\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T05:14:15.064Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AyarlarPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Bedirhan\\Desktop\\gorselProgramlama\\odevler\\odev3\\Odev3\\Odev3\\Pages\\AyarlarPage.xaml.cs",
+              "RelativeDocumentMoniker": "Odev3\\Pages\\AyarlarPage.xaml.cs",
+              "ToolTip": "C:\\Users\\Bedirhan\\Desktop\\gorselProgramlama\\odevler\\odev3\\Odev3\\Odev3\\Pages\\AyarlarPage.xaml.cs",
+              "RelativeToolTip": "Odev3\\Pages\\AyarlarPage.xaml.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAowCoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T05:12:20.765Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AyarlarPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Bedirhan\\Desktop\\gorselProgramlama\\odevler\\odev3\\Odev3\\Odev3\\Pages\\AyarlarPage.xaml",
+              "RelativeDocumentMoniker": "Odev3\\Pages\\AyarlarPage.xaml",
+              "ToolTip": "C:\\Users\\Bedirhan\\Desktop\\gorselProgramlama\\odevler\\odev3\\Odev3\\Odev3\\Pages\\AyarlarPage.xaml",
+              "RelativeToolTip": "Odev3\\Pages\\AyarlarPage.xaml",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAgwDUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-05T05:07:46.662Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

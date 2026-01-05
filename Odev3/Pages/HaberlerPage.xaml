@@ -1,0 +1,65 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+              x:Class="Odev3.Pages.HaberlerPage"
+             Title="MAUI Haber App"
+              BackgroundColor="{AppThemeBinding Light={StaticResource BackgroundLight}, Dark={StaticResource BackgroundDark}}">
+
+    <ContentPage.Resources>
+        <Style TargetType="Button">
+            <Setter Property="Background" Value="Transparent"/>
+            <Setter Property="TextColor" Value="Blue"/>
+        </Style>
+    </ContentPage.Resources>
+
+    <Grid RowDefinitions="Auto,*" Margin="10">
+        <CollectionView x:Name="lstCategory">
+
+            <CollectionView.ItemTemplate>
+                <DataTemplate>
+                    <Button Text="{Binding Category}"
+                            CommandParameter="{Binding }"
+                            Clicked="LoadRSSNews"/>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+            <CollectionView.ItemsLayout>
+                <LinearItemsLayout Orientation="Horizontal" ItemSpacing="10"/>
+            </CollectionView.ItemsLayout>
+            
+        </CollectionView>
+
+
+        <CollectionView x:Name="lstNews" 
+                        SelectionMode="Single"
+                        SelectionChanged="OpenNewsDetail"
+                        Grid.Row="1">
+            <CollectionView.ItemTemplate>
+                <DataTemplate>
+                    <StackLayout Padding="10" Spacing="10">
+                        <Image Source="{Binding ImageUrl}" 
+                               HeightRequest="200" 
+                               Aspect="AspectFill"
+                               IsVisible="{Binding HasImage}"/>
+                        <Label Text="{Binding title}" 
+                               FontSize="16"
+                               FontAttributes="Bold"
+                               HorizontalOptions="Center"
+                               HorizontalTextAlignment="Center"/>
+                        <HorizontalStackLayout HorizontalOptions="Center" Spacing="5">
+                            <Label Text="{Binding author}" 
+                                   FontSize="12"
+                                   TextColor="Gray"/>
+                            <Label Text=" | " 
+                                   FontSize="12"
+                                   TextColor="Gray"/>
+                            <Label Text="{Binding pubDate}" 
+                                   FontSize="12"
+                                   TextColor="Gray"/>
+                        </HorizontalStackLayout>
+                    </StackLayout>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+    </Grid>
+
+</ContentPage>
